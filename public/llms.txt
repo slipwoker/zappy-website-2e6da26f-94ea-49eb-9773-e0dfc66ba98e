@@ -1652,7 +1652,7 @@ https://mutzagim.co.il/product/mykl-zeus-sdrh-272-4a2-12xgh2
 ### יחידת מגירות PRACTIBOX – 5 מגירות שקופות
 https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-5-mgyrvt-shkvpvt-eqfwaj
 - Price: 142.40 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: ארגזי פלסטיק ומיכלי אחסון 
 - SKU: PR51640001
 - Brand: iMilani 
@@ -1662,7 +1662,7 @@ https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-5-mgyrvt-shkvpvt-eqfwaj
 ### יחידת מגירות PRACTIBOX – 2 מגירות שקופות
 https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-2-mgyrvt-shkvpvt-7891af
 - Price: 340.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: ארגזי פלסטיק ומיכלי אחסון 
 - SKU: PR23530001
 - Brand: iMilani 
@@ -1682,7 +1682,7 @@ https://mutzagim.co.il/product/mykl-zeus-sdrh-272-2-2rje9i
 ### יחידת מגירות PRACTIBOX – 6 מגירות שקופות
 https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-6-mgyrvt-shkvpvt-mgej6s
 - Price: 89.60 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: ארגזי פלסטיק ומיכלי אחסון 
 - SKU: PR61120001
 - Brand: iMilani 
@@ -1722,7 +1722,7 @@ https://mutzagim.co.il/product/mykl-zeus-sdrh-272-3a2-21vfut
 ### יחידת מגירות PRACTIBOX – 3 מגירות שקופות
 https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-3-mgyrvt-shkvpvt-xms0og
 - Price: 225.38 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: ארגזי פלסטיק ומיכלי אחסון 
 - SKU: PR32400001
 - Brand: iMilani 
@@ -1732,7 +1732,7 @@ https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-3-mgyrvt-shkvpvt-xms0og
 ### יחידת מגירות PRACTIBOX – 4 מגירות שקופות
 https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-4-mgyrvt-shkvpvt-t978br
 - Price: 220.90 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: ארגזי פלסטיק ומיכלי אחסון 
 - SKU: PR42060001
 - Brand: iMilani 
@@ -1742,7 +1742,7 @@ https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-4-mgyrvt-shkvpvt-t978br
 ### יחידת מגירות PRACTIBOX – 9 מגירות שקופות
 https://mutzagim.co.il/product/ychydt-mgyrvt-practibox-9-mgyrvt-shkvpvt-b19hej
 - Price: 86.38 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: ארגזי פלסטיק ומיכלי אחסון 
 - SKU: PR90770001
 - Brand: iMilani 
@@ -1822,7 +1822,7 @@ https://mutzagim.co.il/product/mksh-esd-mvlyk-lmkl-400300-mm-35w08n
 ### סט קיט מדפים ERREX תוצרת איטליה
 https://mutzagim.co.il/product/st-kyt-mdpym-errex-tvtsrt-aytlyh-woedyp
 - Price: 531.00 ILS (sale, was 650.00 ILS)
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: Dalmine
 - Description: קיט מדפים ארוז בקרטון קל ונוח להובלה והרכבה, עומס 170 ק"ג למדף
@@ -1831,7 +1831,7 @@ https://mutzagim.co.il/product/st-kyt-mdpym-errex-tvtsrt-aytlyh-woedyp
 ### סט מדפים מודלרים 150/50/197H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15050197h-au0oco
 - Price: 965.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 197 ס"מ, 4 מדפים בעומק 50 ס"מ, עומס מפולג 140 ק"ג למדף.
 - Image: https://mutzagim.co.il/assets/product-1778588804484-8htwu8.webp
@@ -1839,7 +1839,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15050197h-au0oco
 ### סט מדפים מודלרים 120/80/250H 
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-12080250h-lj8d7a
 - Price: 1294.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 120 ס"מ (128 ס"מ כולל מסגרות), גובה 250 ס"מ, עומק 80 ס"מ, 5 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1848,7 +1848,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-12080250h-lj8d7a
 ### סט מדפים מודלרים 150/80/250H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15080250h-ubbtpw
 - Price: 1480.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 250 ס"מ, עומק 80 ס"מ, 5 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1857,7 +1857,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15080250h-ubbtpw
 ### סט מדפים מודלרים 150/80/197H (Copy)
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15080197h-copy-y8c7cb
 - Price: 1203.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 120 ס"מ (128 ס"מ כולל מסגרות), גובה 197 ס"מ, עומק 80 ס"מ, 4 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1866,7 +1866,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15080197h-copy-y8c7cb
 ### סט מדפים מודלרים 150/80/197H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15080197h-d7avk6
 - Price: 1203.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 197 ס"מ, עומק 80 ס"מ, 4 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1875,7 +1875,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15080197h-d7avk6
 ### סט מדפים מודלרים 150/70/250H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15070250h-2fz0h2
 - Price: 1386.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 250 ס"מ, עומק 70 ס"מ, 5 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1884,7 +1884,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15070250h-2fz0h2
 ### סט מדפים מודלרים 150/70/197H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15070197h-dnl8hd
 - Price: 1127.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 197 ס"מ, עומק 70 ס"מ, 4 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1893,7 +1893,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15070197h-dnl8hd
 ### סט מדפים מודלרים 150/60/250H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15060250h-cq1cdx
 - Price: 1293.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 250 ס"מ, עומק 60 ס"מ, 5 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1902,7 +1902,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15060250h-cq1cdx
 ### סט מדפים מודלרים 150/60/197H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15060197h-k9ejlu
 - Price: 1052.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 197 ס"מ, עומק 60 ס"מ, 4 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1911,7 +1911,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15060197h-k9ejlu
 ### סט מדפים מודלרים 150/50/250H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15050250h-8wxrdw
 - Price: 1189.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 250 ס"מ, עומק 50 ס"מ, 5 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1920,7 +1920,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15050250h-8wxrdw
 ### סט מדפים מודלרים 150/40/250H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15040250h-19h2ff
 - Price: 1101.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 250 ס"מ, עומק 40 ס"מ, 5 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1929,7 +1929,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15040250h-19h2ff
 ### סט מדפים מודלרים 150/40/197H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15040197h-9m52qg
 - Price: 894.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 197 ס"מ, עומק 40 ס"מ, 4 מדפים בעומס מפולג 140 ק"ג למדף.
@@ -1938,7 +1938,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15040197h-9m52qg
 ### סט מדפים מודלרים 150/32/250H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15032250h-qoeb88
 - Price: 1049.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM 
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 250 ס"מ, עומק 32 ס"מ, 5 מדפים בעומס מפולג 140 ק"ג למדף. אופציה ליח' המשך
@@ -1947,7 +1947,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15032250h-qoeb88
 ### סט מדפים מודלרים 150/32/197H
 https://mutzagim.co.il/product/st-mdpym-mvdlrym-15032197h-0bb5ap
 - Price: 806.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס קל ובינוני
 - Brand: METALSISTEM
 - Description: סט מדפים מודלרים באורך 150 ס"מ (158 ס"מ כולל מסגרות), גובה 197 ס"מ, עומק 32 ס"מ, 4 מדפים בעומס מפולג 140 ק"ג למדף. אופציה ליח' המשך
@@ -1956,7 +1956,7 @@ https://mutzagim.co.il/product/st-mdpym-mvdlrym-15032197h-0bb5ap
 ### אחסונית/ארקלית מס' 1 צבע כחול
 https://mutzagim.co.il/product/achsvnytarklyt-ms-1-tsba-kchvl-iginrn
 - Price: 112.10 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: ארגזי פלסטיק ומיכלי אחסון 
 - Description: אחסונית/ארקלית מס' 1 צבע כחול
 - Image: https://mutzagim.co.il/assets/product-1779001946474-v9rtug.webp
@@ -1964,7 +1964,7 @@ https://mutzagim.co.il/product/achsvnytarklyt-ms-1-tsba-kchvl-iginrn
 ### הקטגוריות באתר בתהליך הקמה - חזרו שוב בקרוב 
 https://mutzagim.co.il/product/hktgvryvt-batr-bthlyk-hkmh-chzrv-shvb-bkrvb-qt43hk
 - Price: 0.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מידוף מחסן לעומס כבד ומשטחים
 - Description: אנחנו משדרגים את האתר ומעדכנים מוצרים חדשים מדי יום, בכל שאלה מוזמנים ליצור אתנו קשר בטלפון או במייל
 - Image: https://mutzagim.co.il/assets/image-product-image-1778161336192-3v7vxo.webp
